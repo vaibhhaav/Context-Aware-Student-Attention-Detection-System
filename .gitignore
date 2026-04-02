@@ -1,0 +1,14 @@
+# Virtual environment
+attention_env/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files (optional if large)
+*.pt
+
+# System files
+.DS_Store
